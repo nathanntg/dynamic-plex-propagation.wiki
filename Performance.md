@@ -11,5 +11,4 @@ Potential further optimizations include:
 * Implementing a lower level k-plex search algorithm.
 * Refining the stitching of communities across time.
 * Reducing RAM usage by storing the algorithm output in structured arrays rather than cell arrays.
-* Adding full support for logical functional networks.
 * Utilizing the parallel toolbox.
