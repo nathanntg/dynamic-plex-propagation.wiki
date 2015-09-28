@@ -12,5 +12,3 @@ Potential further optimizations include:
 * Refining the stitching of communities across time.
 * Reducing RAM usage by storing the algorithm output in structured arrays rather than cell arrays.
 * Utilizing the parallel toolbox.
-
-Here's an edit from Mark.
