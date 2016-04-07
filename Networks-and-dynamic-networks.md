@@ -2,7 +2,7 @@ The dynamic plex propagation algorithm is a way of analysis a dynamic network. T
 
 The dynamic plex propagation algorithm is designed and built around **binary, undirected networks** (although is potentially adaptable to either weighted or directed networks). The image below shows a basic example of such a network.
 
-![Example Network](https://github.com/nathanntg/dynamic-plex-propagation/blob/master/example/images/graph.png)
+![Example Network](https://github.com/nathanntg/dynamic-plex-propagation/blob/master/example/images/graph2.png)
 
 Each dot in the above image is known as a vertex, while the lines between the vertices are known as edges. A network or graph is used to represent connectivity between vertices. A frequently cited example is social networks, where the vertices are people and edges represent associations (such as friendships). Looking at these networks through such visualizations, and the associated mathematical tools, provides a way to identify how different vertices and edges play a role in the network. In the social network example, it is possible to look for vertices that have many connections and therefore represent well-connected or influential people within a social group. Alternatively, in computer network management, network diagrams are used to identify potential bottlenecks (vertices that can only be reached via a single path, which is vulnerable to failure).
 
